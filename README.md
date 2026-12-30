@@ -179,11 +179,11 @@ Cloud SQL → Firebase Hosting
 | System | Status | Response |
 |---|---|---|
 | [RO MedRAG](https://romedrag.me) | 🔴 DOWN | n/a |
-| [BullshiftDetector](https://bullshiftdetector.web.app) | 🟢 LIVE | 24 ms |
-| [MR Buses](https://mrbusportal.com) | 🟢 LIVE | 59 ms |
+| [BullshiftDetector](https://bullshiftdetector.web.app) | 🟢 LIVE | 69 ms |
+| [MR Buses](https://mrbusportal.com) | 🟢 LIVE | 1850 ms |
 | [RO Fraud Detection](https://rover-ai.duckdns.org) | 🔴 DOWN | n/a |
 
-<sub>🤖 Checked automatically every 6 hours by GitHub Actions · last run 2026-12-30 14:10 UTC</sub>
+<sub>🤖 Checked automatically every 6 hours by GitHub Actions · last run 2026-12-30 20:46 UTC</sub>
 <!-- STATUS:END -->
 
 </div>
